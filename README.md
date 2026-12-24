@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm BrianWaters50979 📝
 
-<!--
-**BrianWaters50979/BrianWaters50979** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Just building things.
 
-Here are some ideas to get you started:
+> Good evening! Diving into C · Python & Django 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- `C#`
+- `Ruby`
+- `C & Linux`
+- `Dart`
+- `TypeScript & React`
+- `SQL`
+- `OCaml`
+
+### A few things about me
+
+- 🔭 Currently building an open-source library
+- 🌱 Learning Portuguese and Vietnamese
+
+### Off the clock
+
+- ⚡ I have rewritten this README more than once.
+
+### Right now
+
+- 📚 Learning R and Ruby
+- 🧪 Exploring open source
